@@ -130,7 +130,7 @@ http://server.com/api/curvyllama/singlerider
       }
     }
   ], 
-  "partyCount": 6
+  "partyCount": 2
 }
 ```
 
