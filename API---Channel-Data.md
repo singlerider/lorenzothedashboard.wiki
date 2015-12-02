@@ -129,3 +129,29 @@ http://server.com/api/curvyllama/singlerider
   ]
 }
 ```
+
+### /api/{channelName}/chatters
+Returns an object containing all users currently logged into a channel's chat
+@param channelName The channel name.
+#### Response
+Example:
+http://server.com/api/curvyllama/chatters
+```json
+{
+  "_links": {}, 
+  "chatter_count": 4, 
+  "chatters": {
+    "admins": [], 
+    "global_mods": [], 
+    "moderators": [
+      "moderatorname1", 
+      "moderatorname2"
+    ], 
+    "staff": [], 
+    "viewers": [
+      "1o1canadian", 
+      "agentjesse"
+    ]
+  }
+}
+```
