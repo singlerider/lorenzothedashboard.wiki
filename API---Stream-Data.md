@@ -28,3 +28,18 @@ Example:
  }
 ]
 ```
+### /api/{channelName}/chat
+Returns all chat data for the channel
+@param channelName The channel name. 
+#### Response
+Example 
+```json
+{
+  "messages": [
+    {
+      time: "Wed, 02 Dec 2015 05:10:34 GMT",
+      message: "Hey MrZanki lirikWc",
+      author: 'singlerider'
+    }
+   }
+```
