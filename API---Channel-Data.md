@@ -24,8 +24,8 @@ commands: [
  {
    'command': '!commandName',
    'creator': 'username',
-   'userLevel': 'MOD|STAND',
-   'time': 1449032547,
+   'userLevel': 'mod|reg',
+   'time': "Wed, 02 Dec 2015 05:10:34 GMT",
    'response': '{} is definitely not passive-aggressively waiting in TeamSpeak Keepo',
    'timesUsed': 243
  }
