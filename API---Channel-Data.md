@@ -12,7 +12,7 @@ Returns general information(if any) about the chat.
 http://server.com/api/curvyllama
 ___no response___
 
-### /api/{channelName}/commands
+### /api/chat/<string:channel>
 Returns a list of custom commands available in the chat.
 @param channelName The channel name. 
 #### Response
@@ -20,6 +20,7 @@ Example:
 http://server.com/api/curvyllama/commands
 ```json
 {
+  "commandCount": 2, 
   "commands": [
     {
       "command": "!testcommand1",
@@ -48,6 +49,7 @@ Example:
 http://server.com/api/curvyllama/chat
 ```json
 {
+  "messageCount": 2, 
   "messages": [
     {
       "message": "This is an example chat message response",
@@ -72,6 +74,7 @@ Example:
 http://server.com/api/curvyllama/singlerider
 ```json
 {
+  "messageCount": 2, 
   "messages": [
     {
       "message": "This is an example chat message response",
@@ -126,7 +129,8 @@ http://server.com/api/curvyllama/singlerider
         "forTrade": 2
       }
     }
-  ]
+  ], 
+  "partyCount": 6
 }
 ```
 
