@@ -59,8 +59,7 @@ http://server.com/api/curvyllama/singlerider
   "messages": [
     {
       time: "Wed, 02 Dec 2015 05:10:34 GMT",
-      message: "Hey MrZanki lirikWc",
-      author: 'singlerider'
+      message: "Hey MrZanki lirikWc"
     }
    }
 ```
