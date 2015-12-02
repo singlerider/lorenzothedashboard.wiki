@@ -19,7 +19,8 @@ Returns a list of custom commands available in the chat.
 Example: 
 http://server.com/api/curvyllama/commands
 ```json
-[
+{
+commands: [
  {
    'command': '!commandName',
    'creator': 'username',
@@ -29,6 +30,7 @@ http://server.com/api/curvyllama/commands
    'timesUsed': 243
  }
 ]
+}
 ```
 ### /api/{channelName}/chat
 Returns all chat data for the channel
