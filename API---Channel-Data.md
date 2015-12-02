@@ -20,16 +20,24 @@ Example:
 http://server.com/api/curvyllama/commands
 ```json
 {
-commands: [
- {
-   'command': '!commandName',
-   'creator': 'username',
-   'userLevel': 'mod|reg',
-   'time': "Wed, 02 Dec 2015 05:10:34 GMT",
-   'response': '{} is definitely not passive-aggressively waiting in TeamSpeak Keepo',
-   'timesUsed': 243
- }
-]
+  "commands": [
+    {
+      "command": "!testcommand1",
+      "creator": "exampleusername1",
+      "response": "Example string response for command",
+      "time": "Tue, 01 Dec 2015 02:07:10 GMT",
+      "timesUsed": 1,
+      "userLevel": "reg"
+    },
+    {
+      "command": "!testcommand2",
+      "creator": "exampleusername2",
+      "response": "Another example string response",
+      "time": "Tue, 01 Dec 2015 02:05:06 GMT",
+      "timesUsed": 2,
+      "userLevel": "mod"
+    }
+  ]
 }
 ```
 ### /api/{channelName}/chat
@@ -42,11 +50,17 @@ http://server.com/api/curvyllama/chat
 {
   "messages": [
     {
-      time: "Wed, 02 Dec 2015 05:10:34 GMT",
-      message: "Hey MrZanki lirikWc",
-      author: 'singlerider'
+      "message": "This is an example chat message response",
+      "time": "Tue, 01 Dec 2015 09:08:46 GMT",
+      "author": "exampleusername1"
+    },
+    {
+      "message": "This is a subsequent message in descending order",
+      "time": "Tue, 01 Dec 2015 09:07:55 GMT",
+      "author": "exampleusername2"
     }
-   }
+  ]
+}
 ```
 
 ### /api/{channelName}/chat/{username}
@@ -60,8 +74,58 @@ http://server.com/api/curvyllama/singlerider
 {
   "messages": [
     {
-      time: "Wed, 02 Dec 2015 05:10:34 GMT",
-      message: "Hey MrZanki lirikWc"
+      "message": "This is an example chat message response",
+      "time": "Tue, 01 Dec 2015 09:08:46 GMT"
+    },
+    {
+      "message": "This is a subsequent message in descending order",
+      "time": "Tue, 01 Dec 2015 09:07:55 GMT"
     }
-   }
+  ]
+}
+```
+
+### /api/pokemon/{username}
+Returns a list of a given user's captured Pokemon
+@param username the user to check the party of
+#### Response
+Example:
+http://server.com/api/curvyllama/singlerider
+```json
+{
+  "party": [
+    {
+      "caughtBy": "singlerider",
+      "level": 5,
+      "nickname": "Scyther",
+      "pokemonId": 123,
+      "position": 1,
+      "sale": {
+        "askingPrice": null,
+        "forSale": 0
+      },
+      "trade": {
+        "askingLevel": null,
+        "askingTrade": null,
+        "forTrade": 0
+      }
+    },
+    {
+      "caughtBy": "singlerider",
+      "level": 28,
+      "nickname": "Jolteon",
+      "pokemonId": 135,
+      "position": 2,
+      "sale": {
+        "askingPrice": null,
+        "forSale": 0
+      },
+      "trade": {
+        "askingLevel": 5,
+        "askingTrade": 64,
+        "forTrade": 2
+      }
+    }
+  ]
+}
 ```
