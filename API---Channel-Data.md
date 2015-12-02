@@ -12,7 +12,7 @@ Returns general information(if any) about the chat.
 http://server.com/api/curvyllama
 ___no response___
 
-### /api/chat/<string:channel>
+### /api/chat/{channelName}
 Returns a list of custom commands available in the chat.
 @param channelName The channel name. 
 #### Response
@@ -41,7 +41,7 @@ http://server.com/api/curvyllama/commands
   ]
 }
 ```
-### /api/{channelName}/chat
+### /api/chat/{channelName}
 Returns all chat data for the channel
 @param channelName The channel name. 
 #### Response
@@ -65,7 +65,7 @@ http://server.com/api/curvyllama/chat
 }
 ```
 
-### /api/{channelName}/chat/{username}
+### /api/chat/{channelName}/{username}
 Returns all chat messages for a specific author
 @param channelName The channel name. 
 @param username The name of the author to filter the chats from 
@@ -134,7 +134,7 @@ http://server.com/api/curvyllama/singlerider
 }
 ```
 
-### /api/{channelName}/chatters
+### /api/chatters/{channelName}
 Returns an object containing all users currently logged into a channel's chat
 @param channelName The channel name.
 #### Response
