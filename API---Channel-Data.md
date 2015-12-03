@@ -14,6 +14,7 @@ ___no response___
 
 ### /api/chat/{channelName}
 Returns a list of custom commands available in the chat.
+
 @param channelName The channel name. 
 #### Response
 Example: 
@@ -43,6 +44,7 @@ http://server.com/api/curvyllama/commands
 ```
 ### /api/chat/{channelName}
 Returns all chat data for the channel
+
 @param channelName The channel name. 
 #### Response
 Example:
@@ -67,7 +69,9 @@ http://server.com/api/curvyllama/chat
 
 ### /api/chat/{channelName}/{username}
 Returns all chat messages for a specific author
+
 @param channelName The channel name. 
+
 @param username The name of the author to filter the chats from 
 #### Response
 Example:
@@ -88,12 +92,30 @@ http://server.com/api/curvyllama/singlerider
 }
 ```
 
+### /api/points/{username}
+Returns the amount of points a user has and their time in chat
+
+@param username the user to check the points of
+Example:
+http://server.com/api/points/singlerider
+```json
+{
+  "points": {
+    "donationPoints": 17030,
+    "timeInChat": 390,
+    "timePoints": 78,
+    "totalPoints": 17420
+  }
+}
+```
+
 ### /api/pokemon/{username}
 Returns a list of a given user's captured Pokemon
+
 @param username the user to check the party of
 #### Response
 Example:
-http://server.com/api/curvyllama/singlerider
+http://server.com/api/pokemon/singlerider
 ```json
 {
   "party": [
@@ -136,6 +158,7 @@ http://server.com/api/curvyllama/singlerider
 
 ### /api/chatters/{channelName}
 Returns an object containing all users currently logged into a channel's chat
+
 @param channelName The channel name.
 #### Response
 Example:
